@@ -1,12 +1,9 @@
-## Hi there 👋
+# SPARK LAB NYC
 
-<!--
+## Introduction
 
-**Here are some ideas to get you started:**
+Welcome to the official SPARK Lab NYC GitHub page! You can find the group website at [rmp15.github.io](rmp15.github.io).
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Resources
+
+We're working on a full Notion to provide guidelines! Watch this space.
