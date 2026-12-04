@@ -1,9 +1,15 @@
 # SPARK LAB NYC
 
-## Introduction
+![](banner/sparklabnycbanner.jpg)
 
-Welcome to the official SPARK Lab NYC GitHub page! You can find the group website [here](https://sparklabnyc.github.io).
+[Official group website](https://sparklabnyc.github.io)
 
-## Resources
+[The team](sparklabnyc.github.io/site/the_team.html)
 
-We're working on a full Wiki to provide lab guidelines! Watch this space.
+[Opportunties to join SPARK Lab NYC](sparklabnyc.github.io/site/opportunties_to_join_spark_lab_nyc.html)
+
+[Publications](sparklabnyc.github.io/site/publications.html)
+
+[Press coverage](sparklabnyc.github.io/site/press_coverage.html)
+
+[Lab wiki](https://github.com/sparklabnyc/resources/wiki)
