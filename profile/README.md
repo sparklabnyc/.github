@@ -2,7 +2,7 @@
 
 [Official group website](https://sparklabnyc.github.io)
 
-[The team](sparklabnyc.github.io/site/the_team.html)
+[The team](https://sparklabnyc.github.io/site/the_team.html)
 
 [Opportunties to join SPARK Lab NYC](sparklabnyc.github.io/site/opportunties_to_join_spark_lab_nyc.html)
 
