@@ -1,5 +1,3 @@
-# SPARK LAB NYC
-
 ![](banner/sparklabnycbanner.jpg)
 
 [Official group website](https://sparklabnyc.github.io)
