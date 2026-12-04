@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to the official SPARK Lab NYC GitHub page! You can find the group website [here](https://rmp15.github.io).
+Welcome to the official SPARK Lab NYC GitHub page! You can find the group website [here](https://sparklabnyc.github.io).
 
 ## Resources
 
